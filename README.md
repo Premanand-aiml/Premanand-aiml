@@ -20,7 +20,7 @@ I'm an **AI/ML engineer** building **agentic AI workflows** and **applied deep l
 
 | Role | Company | When | What I did |
 |---|---|---|---|
-| **AI/ML Engineer Intern** | QSpiders, Thane | Jul 2026 – Dec 2026 | Built Python backends and FastAPI integrations for AI automation workflows, connecting LLM and ML APIs into reliable, production-ready endpoints |
+| **AI/ML Engineer Intern** | QSpiders, Thane | Jul – Dec 2026 | Built Python backends and FastAPI integrations for AI automation workflows, connecting LLM and ML APIs into reliable, production-ready endpoints |
 | **Freelance Web & AI Developer** | Independent | 2025 – 2026 | Built and deployed live commercial websites and management dashboards for **5+ paying clients** — Shape N Size Gym, Dr. Sathe's ENT Clinic, C T Solar, The People's Post — with Next.js, React, zero-cost cloud hosting and WhatsApp booking integrations |
 
 **Education:** B.E. Computer Science & Engineering, University of Mumbai · 2026
