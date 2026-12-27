@@ -14,7 +14,7 @@ I'm an **AI/ML engineer** building **agentic AI workflows** and **applied deep l
 
 ## 🚀 Featured work
 
-### 🫁 Pneumonia Detection — Chest X-Ray Research Prototype
+### 🔬 Pneumonia Detection — Chest X-Ray Research Prototype
 
 `DenseNet-121` · `PyTorch` · `FastAPI` · `React` — [**Code**](https://github.com/Premanand-aiml/pneumonia-detection) · [**Live demo**](https://pneumonia-detection-8l1f.onrender.com) · [**Paper**](https://www.irjmets.com/paperdetail.php?paperId=beae9a5e7e0e51ba28a5889f383afa76)
 
