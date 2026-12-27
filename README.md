@@ -1,18 +1,50 @@
-# 💫 About Me:
-### About Me 🚀<br><br>- 🔭 **Currently Building:** **Barks and Meows**, a tailored web application for a client focusing on clean UI and seamless user experience.<br>- 🌱 **Active Focus:** Deepening my skills in **Python-based Machine Learning** and actively exploring **Large Language Models (LLMs)**, prompt engineering, and emerging model architectures.<br>- 👯 **Collaboration:** Eager to contribute to **high-quality, real-world AI/ML open-source projects** that make a genuine impact.<br>- 💬 **Let's Talk About:** My published research paper on **Pneumonia Detection (CNN)**, model training, and deploying APIs.<br>- 📫 **Reach Me:** [premanandgawali@gmail.com](mailto:premanandgawali@gmail.com)
+# Premanand Gawali
 
+**AI/ML Engineer** building agentic AI workflows and applied deep learning systems — from model training and evaluation to APIs, interfaces, and honest documentation.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/yFr6fXq2) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:premanandgawali@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Apache Hadoop](https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![nVIDIA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Node-RED](https://img.shields.io/badge/Node--RED-%238F0000.svg?style=for-the-badge&logo=node-red&logoColor=white) ![Semantic UI React](https://img.shields.io/badge/Semantic%20UI%20React-%2335BDB2.svg?style=for-the-badge&logo=SemanticUIReact&logoColor=white) ![Stylus](https://img.shields.io/badge/stylus-%23ff6347.svg?style=for-the-badge&logo=stylus&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Premanand-aiml&theme=apprentice&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Premanand-aiml&theme=apprentice&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Premanand-aiml&theme=apprentice&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[Portfolio](https://premanand.vercel.app) · [LinkedIn](https://www.linkedin.com/in/premanand-gawali-4a3401419) · [Email](mailto:premanandgawali@gmail.com)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Premanand-aiml&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured work
+
+### 🫁 Pneumonia Detection — DenseNet-121 Chest X-Ray Research Prototype
+
+A 15-label chest X-ray research prototype with Grad-CAM heatmaps, DICOM/PNG/JPG support, batch scoring, and a FastAPI + React web interface.
+
+- **Paper (co-author):** *Deep Learning-Based Pneumonia Detection from Chest X-Rays Using DenseNet-121*, IRJMETS, April 2026 — reports **94.75% sensitivity**, **83.11% specificity**, **74.52% precision**, and **0.8343 F1** on 3,000 held-out images.
+- **Code:** [Premanand-aiml/pneumonia-detection](https://github.com/Premanand-aiml/pneumonia-detection)
+- **Live demo:** [pneumonia-detection-8l1f.onrender.com](https://pneumonia-detection-8l1f.onrender.com)
+- **Paper:** [IRJMETS](https://www.irjmets.com/paperdetail.php?paperId=beae9a5e7e0e51ba28a5889f383afa76)
+
+> Research prototype only — not a medical device, not clinically validated, and not for clinical diagnosis.
+
+### 🧭 Talent Market Scout Agent
+
+A LangGraph agent that turns a one-line hiring request (e.g. *"Data Analyst, Bangalore"*) into an evidence-backed talent market brief from live Adzuna job postings. Includes human-in-the-loop clarification via `interrupt()`/`Command(resume=...)`, bounded broadening retries, deduplication, salary normalisation, Pydantic-validated JSON/Markdown briefs, and a 30-test mocked pytest suite run in GitHub Actions CI.
+
+- **Code:** [Premanand-aiml/talent-market-scout](https://github.com/Premanand-aiml/talent-market-scout)
+- **Live demo:** [task1-sfn3.onrender.com](https://task1-sfn3.onrender.com) — bring your own LLM/Adzuna keys for live runs
+
+### 💼 Portfolio Website
+
+Personal portfolio built with React 18, TypeScript, Vite, Three.js (React Three Fiber), and GSAP.
+
+- **Live:** [premanand.vercel.app](https://premanand.vercel.app)
+- **Code:** [Premanand-aiml/premanand-portfolio](https://github.com/Premanand-aiml/premanand-portfolio)
+
+> Live demos are hosted on Render's free tier and may take up to ~1 minute to wake on the first request.
+
+---
+
+## Toolkit
+
+`Python` · `PyTorch` · `LangGraph` · `LangChain` · `Pydantic` · `FastAPI` · `React` · `TypeScript` · `Vite` · `Docker` · `GitHub Actions`
+
+---
+
+## Contact
+
+- **Email:** [premanandgawali@gmail.com](mailto:premanandgawali@gmail.com)
+- **LinkedIn:** [in/premanand-gawali-4a3401419](https://www.linkedin.com/in/premanand-gawali-4a3401419)
+- **Portfolio:** [premanand.vercel.app](https://premanand.vercel.app)
